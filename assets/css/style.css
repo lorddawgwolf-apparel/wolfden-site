@@ -94,7 +94,7 @@ p{margin:0 0 1em}
 .hero .btn-row{margin-top:1.6rem}
 @media (max-width:640px){
   .hero{min-height:auto;padding-top:17rem}
-  .hero-bg{object-position:50% 0;height:24rem}
+  .hero-bg{object-position:81% 0;height:24rem}
   .hero::after{background:linear-gradient(0deg,var(--bg) 0%,var(--bg) calc(100% - 24rem),rgba(12,11,10,.2) calc(100% - 12rem),rgba(12,11,10,0) 100%)}
 }
 
